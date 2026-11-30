@@ -36,7 +36,7 @@ A fast, animated one-page menu website for a family-owned takeaway in Mashishing
 ## What I'm working on
 
 - **OneBoard**, a digital airport boarding pass where one signed QR code covers check-in, security and boarding. I lead a team of four on this project.
-- **A point-of-sale system** for a food takeaway business, as part of my work-integrated learning. I ran the client discovery, wrote the requirements and designed the database.
+
 
 ## Projects
 
