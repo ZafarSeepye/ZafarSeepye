@@ -6,7 +6,7 @@ I'm a final-year Software Engineering student at CTU Training Solutions in Preto
 
 I'm currently looking for a software development or engineering internship or graduate role.
 
-zafarseepye.github.io - View My Profile 
+🌐 **[zafarseepye.github.io](https://zafarseepye.github.io)**: view my profile
 
 ## Featured project: JobFit AI
 
@@ -18,6 +18,21 @@ Paste a job advert and a CV, and JobFit AI gives an honest fit score, the requir
 - Rate limits, input validation, prompt-injection defence and security headers to protect it in public
 - 43 automated tests, GitHub Actions CI, and hosted in a Docker container on Render
 
+## Client project: Tasty's Take Aways website
+
+**[View the case study](https://github.com/ZafarSeepye/Tastys-Website-Showcase)** · Live site coming soon
+
+<a href="https://github.com/ZafarSeepye/Tastys-Website-Showcase">
+  <img src="https://raw.githubusercontent.com/ZafarSeepye/Tastys-Website-Showcase/main/assets/banner.jpg" alt="Tasty's Take Aways menu website" width="700" />
+</a>
+
+A fast, animated one-page menu website for a family-owned takeaway in Mashishing, built under my web studio, ZSC Web Studio.
+
+- The full menu (8 categories, nearly 50 items) is generated from one data file, so a price change is a one-line edit
+- A live "Open now / Closed" badge worked out in South African time, plus tap-to-call, WhatsApp and directions
+- Food photos rebuilt from the client's posters with AI super-resolution upscaling
+- Security tested before launch: XSS, clickjacking and file-leak attacks blocked with a Content Security Policy and security headers
+
 ## What I'm working on
 
 - **OneBoard**, a digital airport boarding pass where one signed QR code covers check-in, security and boarding. I lead a team of four on this project.
@@ -28,6 +43,7 @@ Paste a job advert and a CV, and JobFit AI gives an honest fit score, the requir
 | Project | What it does | Built with |
 |---|---|---|
 | [JobFit AI](https://github.com/ZafarSeepye/JobFitAI) | Compares a job advert with a CV and gives an honest fit score, gaps and a tailored summary | C#, ASP.NET Core, Claude API, Docker |
+| [Tasty's Take Aways website](https://github.com/ZafarSeepye/Tastys-Website-Showcase) | Animated menu website for a family takeaway, with a live open/closed badge | JavaScript, Vite, GSAP, HTML, CSS |
 | [OneBoard](https://github.com/ZafarSeepye/OneBoard) | Digital boarding pass with one signed QR code for the whole airport journey | ASP.NET Core, SQL Server, EF Core |
 | [Home Affairs ID Processor](https://github.com/ZafarSeepye/home-affairs-id-processor) | Validates South African ID numbers and generates citizen profiles | C#, Windows Forms |
 | [Mzansi Payroll System](https://github.com/ZafarSeepye/MzansiPayrollSystem) | Calculates contractor pay and deductions, backed by unit tests | C#, Windows Forms, MSTest |
@@ -44,7 +60,7 @@ Paste a job advert and a CV, and JobFit AI gives an honest fit score, the requir
 **Frameworks, cloud and tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,azure,docker,githubactions,git,github,sqlite,visualstudio,vscode" alt=".NET, Azure, Docker, GitHub Actions, Git, GitHub, SQLite, Visual Studio, VS Code" />
+  <img src="https://skillicons.dev/icons?i=dotnet,azure,docker,githubactions,git,github,sqlite,vite,visualstudio,vscode" alt=".NET, Azure, Docker, GitHub Actions, Git, GitHub, SQLite, Vite, Visual Studio, VS Code" />
 </p>
 
 **Currently learning**
@@ -55,7 +71,7 @@ Paste a job advert and a CV, and JobFit AI gives an honest fit score, the requir
 
 I'm currently learning **TypeScript** and **Node.js** to build full-stack JavaScript applications.
 
-**Also:** SQL, SQL Server, ASP.NET Core, Entity Framework Core, Windows Forms, Power BI, Claude API, Claude Code, Azure DevOps, unit testing, test-driven development, test plans and defect reporting
+**Also:** SQL, SQL Server, ASP.NET Core, Entity Framework Core, Windows Forms, GSAP, Power BI, Claude API, Claude Code, Azure DevOps, unit testing, test-driven development, test plans and defect reporting
 
 ## Certifications
 
@@ -66,9 +82,10 @@ I'm currently learning **TypeScript** and **Node.js** to build full-stack JavaSc
 
 ## Outside of code
 
-I represented South Africa in bank angling in 2022 and earned my Protea colours.
-Robotics President - High School
-Prefect High School
+- Represented South Africa in bank angling in 2022 and earned my Protea colours
+- Robotics Club President in high school
+- High school prefect
+
 ## Get in touch
 
 [LinkedIn](https://www.linkedin.com/in/zafarseepye) · [Email](mailto:zafarseepye@gmail.com)
